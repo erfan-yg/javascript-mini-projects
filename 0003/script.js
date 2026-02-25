@@ -16,7 +16,7 @@ form.addEventListener("submit" , e =>{
             question.classList.remove("incorrect")
         }
     })
-    if (checkedlist.length === 3) {
+    if (checkedlist.length === questions.length) {
         alert.classList.add("active")
         setTimeout(() => {
             alert.classList.remove("active")
